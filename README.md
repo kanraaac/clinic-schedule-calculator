@@ -14,17 +14,15 @@ npm run build
 npm run preview
 ```
 
-## GitHub에 올리기 (`kanraaac`)
+## GitHub 저장소
 
-1. GitHub에서 **New repository**로 새 리포지토리를 만듭니다 (예: `clinic-schedule-calculator`).
-2. 이 폴더에서 원격을 연결하고 푸시합니다.
+- **원격:** https://github.com/kanraaac/clinic-schedule-calculator  
+- 초기 푸시는 완료되었습니다. 이후 변경분만:
 
 ```bash
-git branch -M main
-git remote add origin https://github.com/kanraaac/여기-리포이름.git
 git add .
-git commit -m "Initial clinic schedule app"
-git push -u origin main
+git commit -m "설명"
+git push
 ```
 
 ## Render 연동 (푸시 시 자동 배포)
